@@ -1,0 +1,81 @@
+@prefix ex: <http://example.org/travel#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ex:TP001 a ex:TouristAttraction ;
+    rdfs:label "Eiffel Tower" ;
+    ex:hasCategory "cultural",
+        "historical" ;
+    ex:hasEntryFee "28"^^xsd:float ;
+    ex:hasRating "4.7"^^xsd:float ;
+    ex:locatedIn ex:Paris .
+
+ex:TP002 a ex:TouristAttraction ;
+    rdfs:label "Louvre Museum" ;
+    ex:hasCategory "cultural",
+        "historical" ;
+    ex:hasEntryFee "22"^^xsd:float ;
+    ex:hasRating "4.8"^^xsd:float ;
+    ex:locatedIn ex:Paris .
+
+ex:TP003 a ex:TouristAttraction ;
+    rdfs:label "Sagrada Familia" ;
+    ex:hasCategory "cultural",
+        "religious" ;
+    ex:hasEntryFee "33"^^xsd:float ;
+    ex:hasRating "4.9"^^xsd:float ;
+    ex:locatedIn ex:Barcelona .
+
+ex:W001 a ex:Wine ;
+    rdfs:label "Chateau Margaux" ;
+    ex:hasPriceTier "premium" ;
+    ex:hasRating "4.9"^^xsd:float ;
+    ex:hasRegion "Bordeaux" ;
+    ex:hasStyle "Red" ;
+    ex:pairsWithFood "aged cheese",
+        "beef",
+        "lamb" .
+
+ex:W002 a ex:Wine ;
+    rdfs:label "Albarino" ;
+    ex:hasPriceTier "mid" ;
+    ex:hasRating "4.4"^^xsd:float ;
+    ex:hasRegion "Galicia" ;
+    ex:hasStyle "White" ;
+    ex:pairsWithFood "salads",
+        "seafood",
+        "tapas" .
+
+ex:W003 a ex:Wine ;
+    rdfs:label "Prosecco DOC" ;
+    ex:hasPriceTier "budget" ;
+    ex:hasRating "4.2"^^xsd:float ;
+    ex:hasRegion "Veneto" ;
+    ex:hasStyle "Sparkling" ;
+    ex:pairsWithFood "appetisers",
+        "fruit desserts",
+        "seafood" .
+
+ex:Barcelona a ex:City ;
+    rdfs:label "Barcelona" ;
+    ex:locatedIn ex:Spain .
+
+ex:France a ex:Country ;
+    rdfs:label "France" .
+
+ex:Spain a ex:Country ;
+    rdfs:label "Spain" .
+
+ex:City a owl:Class .
+
+ex:Country a owl:Class .
+
+ex:Paris a ex:City ;
+    rdfs:label "Paris" ;
+    ex:locatedIn ex:France .
+
+ex:TouristAttraction a owl:Class .
+
+ex:Wine a owl:Class .
+

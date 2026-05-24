@@ -1,0 +1,118 @@
+{
+  "directed": true,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "type": "Place",
+      "name": "Eiffel Tower",
+      "rating": 4.7,
+      "id": "TP001"
+    },
+    {
+      "type": "City",
+      "country": "France",
+      "id": "Paris"
+    },
+    {
+      "type": "Country",
+      "id": "France"
+    },
+    {
+      "type": "Place",
+      "name": "Louvre Museum",
+      "rating": 4.8,
+      "id": "TP002"
+    },
+    {
+      "type": "Place",
+      "name": "Sagrada Familia",
+      "rating": 4.9,
+      "id": "TP003"
+    },
+    {
+      "type": "City",
+      "country": "Spain",
+      "id": "Barcelona"
+    },
+    {
+      "type": "Country",
+      "id": "Spain"
+    },
+    {
+      "type": "Wine",
+      "name": "Chateau Margaux",
+      "style": "Red",
+      "rating": 4.9,
+      "id": "W001"
+    },
+    {
+      "type": "Region",
+      "id": "Bordeaux"
+    },
+    {
+      "type": "Wine",
+      "name": "Albarino",
+      "style": "White",
+      "rating": 4.4,
+      "id": "W002"
+    },
+    {
+      "type": "Region",
+      "id": "Galicia"
+    },
+    {
+      "type": "Wine",
+      "name": "Prosecco DOC",
+      "style": "Sparkling",
+      "rating": 4.2,
+      "id": "W003"
+    },
+    {
+      "type": "Region",
+      "id": "Veneto"
+    }
+  ],
+  "edges": [
+    {
+      "relation": "locatedIn",
+      "source": "TP001",
+      "target": "Paris"
+    },
+    {
+      "relation": "locatedIn",
+      "source": "Paris",
+      "target": "France"
+    },
+    {
+      "relation": "locatedIn",
+      "source": "TP002",
+      "target": "Paris"
+    },
+    {
+      "relation": "locatedIn",
+      "source": "TP003",
+      "target": "Barcelona"
+    },
+    {
+      "relation": "locatedIn",
+      "source": "Barcelona",
+      "target": "Spain"
+    },
+    {
+      "relation": "producedIn",
+      "source": "W001",
+      "target": "Bordeaux"
+    },
+    {
+      "relation": "producedIn",
+      "source": "W002",
+      "target": "Galicia"
+    },
+    {
+      "relation": "producedIn",
+      "source": "W003",
+      "target": "Veneto"
+    }
+  ]
+}
